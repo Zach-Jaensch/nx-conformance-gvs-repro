@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "conformance": {
+    "outputPath": false,
+    "rules": [{ "rule": "./rules/example/index.js" }]
+  }
+}

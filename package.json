@@ -1,0 +1,10 @@
+{
+  "name": "nx-conformance-gvs-repro",
+  "private": true,
+  "packageManager": "pnpm@11.13.1",
+  "devDependencies": {
+    "@nx/conformance": "24.1.0",
+    "@nx/js": "24.1.0",
+    "nx": "24.1.0"
+  }
+}
